@@ -44,30 +44,28 @@ The model explains approximately 53.1% of the variation in popularity scores on 
 
 text
 Spotify-Audio-Features-Hit-Song-Analyzer/
-│
-├── data/                
-├── notebooks/        
-├── src/                  
-├── docs/                 
-├── README.md
-├── requirements.txt
-└── .gitignore
+
+data/ - datasource link and column documentation             
+notebooks/ - step by step jupiter/colab notebooks      
+src/  - streamlit web application               
+docs/ - final project report and ppt                
+README.md
+requirements.txt
+.gitignore
 
 
 ## 7. How to Run Locally
 
-**Step 1: Clone the repository**
+Step 1: Clone the repository
 git clone YOUR-REPOSITORY-URL
 
 
-**Step 2: Open the project**
+Step 2: Open the project
 cd Spotify-Audio-Features-Hit-Song-Analyzer
 
-**Step 3: Install dependencies**
+Step 3: Install dependencies
 pip install -r requirements.txt
 
-**Step 4: Run the Streamlit application**
+Step 4: Run the Streamlit application
 streamlit run src/app.py
-
-Open http://localhost:8501 in your browser.
 
