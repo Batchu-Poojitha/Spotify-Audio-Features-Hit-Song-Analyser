@@ -1,0 +1,33 @@
+## Dataset Information
+
+- **Dataset Name:** Spotify Tracks Dataset
+- **Source:** Kaggle – Maharshi Pandya
+- **Dataset Link:** https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset
+- **Format:** CSV
+- **Records:** 114,000 tracks
+- **Genres:** 114
+
+### Dataset Columns
+
+The dataset contains the following columns:
+
+- `track_id` – Unique track identifier
+- `artists` – Artist name
+- `album_name` – Album name
+- `track_name` – Song name
+- `popularity` – Song popularity score
+- `duration_ms` – Song duration
+- `explicit` – Explicit content indicator
+- `danceability` – Dance suitability
+- `energy` – Song energy level
+- `key` – Musical key
+- `loudness` – Sound intensity
+- `mode` – Major or minor mode
+- `speechiness` – Spoken-word content
+- `acousticness` – Acoustic characteristics
+- `instrumentalness` – Instrumental characteristics
+- `liveness` – Live performance characteristics
+- `valence` – Musical positivity
+- `tempo` – Beats per minute
+- `time_signature` – Musical time signature
+- `track_genre` – Music genre
